@@ -1,3 +1,20 @@
 ---
-title: Welcome to my blog!
+title: HELLO INTERNET IT'S ME ANONYMOUSASTROPHYSICIST
+---
+<p>Behold - A blog where a high school student talks about neuropsychology, autism, and random video games.</p>
+
+<p>Questions? Comments? Video games? Don't worry, I have an email:</p>
+<p>oahrusz@gmail.com</p>
+
+<p>I also have a <a href="https://open.spotify.com/user/31kgyd4nlv2accviuerhdh7xjc6m?si=46bbdc085bd3418e">Spotify profile</a></p>
+
+<p>And that is the extent of my socials enjoy</p>
+
+<p>spoiler warning for literally everything btw</p>
+<br>
+<br>
+
+<p>:)</p>
+---
+
 ---
