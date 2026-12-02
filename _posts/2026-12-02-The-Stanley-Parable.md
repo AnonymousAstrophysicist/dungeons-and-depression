@@ -10,7 +10,7 @@ Okay! Let's go! (breathes in)
 *what have I gotten myself into*
 
 
-Okay. Hi. I'm Olivia, aka AnonymousAstrophysicist. And I'm gonna talk about one of the first real psychological games I played: *The Stanley Parable* by Crows Crows Crows/Galactic Cafe.
+Okay. Hi. I'm AnonymousAstrophysicist. And I'm gonna talk about one of the first real psychological games I played: *The Stanley Parable* by Crows Crows Crows/Galactic Cafe.
 
 To put it simply, The Stanley Parable is a game about a man who works in an office. His coworkers mysteriously disappear due to unforeseen circumstances, and suddenly he's on a magical adventure to stop a mind control apparatus from forcing him into a dead-end job. There's a helpful narrator that guides you through the whole process. Simple enough: a calming voice tells you exactly how to beat the game, and you beat it, and it's over! The end!
 
