@@ -1,5 +1,5 @@
 ---
-title: "Dungeons and Depression"
+
 ---
 <h1>HELLO INTERNET IT'S ME ANONYMOUSASTROPHYSICIST</h1>
 <p>Behold - A blog where a high school student talks about neuropsychology, autism, and random video games.</p>
