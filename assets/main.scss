@@ -1,0 +1,54 @@
+---
+---
+@import url('https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Saira:wght@400;700&display=swap');
+
+@import "minima";
+
+body {
+    background-color: #100d22
+    color: #eee7ff
+    font-family: "Chivo Mono", monospace;
+}
+/* Links */
+a, a:visited {
+    color: #f0a7e8;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* Website title */
+.site-title, .site-title:visited {
+    color: #eee7ff;
+    font-family: "Saira", monospace;
+}
+
+/* Navigation */
+.site-nav .page-link {
+    color: #eee7ff;
+    font-family: "Saira", monospace;
+}
+
+/* Article titles */
+.post-title {
+    font-size: 36px;
+}
+
+/* Article text */
+.post-content {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Header */
+.site-header {
+    border-top: 4px solid #f0a7e8;
+    border-bottom: 1px solid #44365c;
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid #44365c;
+}
