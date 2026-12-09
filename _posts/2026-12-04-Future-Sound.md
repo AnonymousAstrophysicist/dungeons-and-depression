@@ -432,7 +432,7 @@ Other songs referenced:
   <br>
   <br>
   <br>
-I also made a [writing playlist](https://open.spotify.com/playlist/4SBLRNaAUYgkSuoRrukFR1?si=829dbd151094408a) that turned out pretty well!
+I also made a writing playlist (open.spotify.com/playlist/4SBLRNaAUYgkSuoRrukFR1?si=829dbd151094408a) that turned out pretty well!
   <br>
   <br>
 I hope you enjoyed my story :)
