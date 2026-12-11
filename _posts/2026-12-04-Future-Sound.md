@@ -371,6 +371,8 @@ TWO DAYS LATER:
   <br>
 We can't find the body, or the headset. She's still singing. I've had to restrain myself from smashing the computers of interns messing around with H██████ M████ files. We've got to stop sending it new songs. People keep writing them, it keeps messing with people, and we can't risk any more lives. Oh, yeah. Discovery of SCP-0101-Y, the twins at the carousel. We're taking away that record.
 
+![SCP-0101-case-file_01](https://i.ibb.co/wNM3qj1G/scp0101casefile-01.jpg)
+Found this drawn on its wall. Let's hope 427's just sleeping... We could've passed it off as art of M████ or something if it didn't draw the flippin' Foundation logo on it. Sheesh.
 
 
   </p>
