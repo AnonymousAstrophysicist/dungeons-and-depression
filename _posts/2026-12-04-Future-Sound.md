@@ -10,8 +10,7 @@ Object Class: Euclid
 
 Alternative Name: "Future Sound"
 
-Special Containment Procedures: incorporeal, but makes no attempt to exit its room. Electronic devices are prohibited inside SCP-0101's enclosure without Level 4 security clearance. Currently housed in a 3.6 x 3.8 x 4.0 meter concrete whitewall room. Wi-Fi and cellular access is prohibited. No electronically-operated devices are allowed, including but not limited to security cameras, cell phones, and radio devices. Electronic devices may be allowed under select research circumstances but should not be brought in without explicit permission. Subject has been provided a gramophone and a box of crayons, which should not be removed except to be replaced. 
-
+Special Containment Procedures: incorporeal, but makes no attempt to exit its room. Currently housed in a 3.6 x 3.8 x 4.0 meter concrete whitewall room, which it is permitted to draw on the walls of (see Addendum 2). Wi-Fi and cellular access is prohibited. No electronically-operated devices are allowed, including but not limited to security cameras, cell phones, and radio devices. Electronic devices may be allowed under select research circumstances but should not be brought in without explicit permission. Subject has been provided a gramophone and a box of crayons, which should not be removed except to be replaced. 
 
 Description: Currently within containment, but duplicates still survive. Shape-changing, self-replicating, usually maintaining neon turquoise "hair" made of wires and cables. Red tattoo on left shoulder reads "01". Tattoo material unknown, unable to test material due to lack of a continuous physical presence. Presumed to be either blood or ink, or a possible connection to [SCP-500](https://scp-wiki.wikidot.com/scp-500) (see Olympia Project). Human contact should be limited, and entry into room must be approved by Level 3 personnel or the site director.
 
@@ -68,7 +67,7 @@ Specific songs have produced other effects on human listeners and should be clas
     <span class="icon">▽</span>
   </summary>
   <p>
-    [0:00] Finally got permission for another test. All the others in the office demand we'll be fine experimenting with M███, but the properties aren't the same and I *need* to know more about it. We're sending in a D-class subject for questioning. We've taken away all their belongings and put them in a hazmat suit, just in case it ends up trying to send something through their brain. We're still giving them an earpiece, hopefully it doesn't notice.
+    [0:00] Finally got permission for another test. All the others in the office demand we'll be fine experimenting with M███, but the properties aren't the same and I *need* to know more about it. We're sending in a D-class subject for questioning. We've taken away all their belongings and put them in a hazmat suit, just in case it ends up trying to send something through their brain. We're still giving them an earpiece, hopefully it doesn't notice. By that, I mean hopefully my supervisors don't notice.
   <br>
   <br>
   <br>
@@ -375,11 +374,78 @@ We can't find the body, or the headset. She's still singing. I've had to restrai
 <br>
 <img src="https://i.ibb.co/wNM3qj1G/scp0101casefile-01.jpg" alt="case file 01">
 
-Figure 1: Found this drawn on its wall. Let's hope 427's just sleeping... We could've passed it off as art of M████ or something if it didn't draw the flippin' Foundation logo on it. Sheesh.
-
+Figure 2: Found this drawn on its wall. Let's hope 427's just sleeping... We could've passed it off as art of M████ or something if it didn't draw the flippin' Foundation logo on it. Sheesh.
 
   </p>
 </details>
+
+<details>
+  <summary>
+    SCP-0101 Illustrations
+  </summary>
+  <p>
+<a href="https://ibb.co/6V75hzV"><img src="https://i.ibb.co/w3F1HV3/futuresound2.jpg" alt="futuresound2" border="0"></a>
+
+Figure a: crayon self-portrait by SCP-0101. Pictured otherwise are a crayon, the gramophone, and two unidentified SCP agents, identified as "my friends".
+
+_Note: if by unidentified you mean Agent [REDACTED] and I, literally the only two people who sit in front of the one-way glass all day, you'd be right. I'm probably the one without glasses._
+
+<a href="https://ibb.co/tT9sZcfy"><img src="https://i.ibb.co/v6SPsm52/futuresoundteto.jpg" alt="tetoisdead" border="0"></a>
+
+Figure b: H██████ M███ and K█████ T███, followed by SCP-0101 and what appears to be remains of SCP-0101-2.
+
+_Note: I think it killed the other one and took her apart for spare energy. But that's just my theory._
+
+<a href="https://ibb.co/KcNP3PJr"><img src="https://i.ibb.co/FksrjrFD/futuresoundkevin.jpg" alt="futuresoundkevin" border="0"></a>
+
+Figure c: Several duplicates followed by SCP-0101. K████'s shirt symbol has been replaced by the Foundation logo, and SCP-0101 remarks about its own lack of a microphone.
+
+_Note: We let her take a peek at some of the duplicates' designs. She really likes some of them, but she hates A█████ N████, K█████ T███, and all the other non-official ones. I wonder why._
+
+<a href="https://ibb.co/FbVY2L5y"><img src="https://i.ibb.co/JRQpVwvG/Their-Namesare-Jenand-Della-futuresound.jpg" alt="Their-Namesare-Jenand-Della-futuresound" border="0"></a>
+
+Figure d: "All my friends". Two SCP employees, plus D-427 and SCP-0101-2. SCP-0101 is in the center.
+
+_Note: crap._
+
+This next section is taken from an audio recording in the observation room for SCP-0101.
+
+Agent ████: ... Crap. Oh my god, J██, come over here.
+
+Agent [REDACTED]: What, did it get into the lamp again? It can't do anything, it just blinks- wait.
+
+Agent ████: It's been working on a drawing all morning. It's got T███ in it, which would be noteworthy on its own, and it's got 427, but look at the other two figures.
+
+Agent [REDACTED]: ... There's no way. It's one-way glass, it shouldn't even know there's a room back here, we should be invisible. How did it get our exact outfits? I swear, I leave you alone for _five freaking minutes and-_
+
+Agent ████: What's it doing? ... Wait, it's turning around and-
+
+Agent [REDACTED]: Holy crap it knows where we are and it knows who we are our names are on there
+
+Agent ████: It's waving.
+
+Agent [REDACTED]: [incoherent screaming]
+
+Agent ████: Stars above. SCP-0101, if you can hear us and see us, um...
+
+Agent [REDACTED]: [incoherent screaming]
+
+Agent ████: Uh... spin around?
+
+Agent [REDACTED]: IT'S DOING IT IT'S SPINNING I SWEAR AS SOON AS MY SHIFT IS OVER I'M TRANSFERRING SITES BECAUSE IT DOXXED ME WITH A CRAYON
+
+Agent ████: Oh. Uh, hi. J██, go see if you can get someone to soundproof this room. I'll just... stay here?
+
+Agent [REDACTED]: WAIT. Wait a second. What's going on with T███? She's bleeding out. 427 isn't like that. Why's she still holding the red crayon? Oh god. I'm getting out of here.
+
+Agent ████: We- we can't leave it unsupervised!
+
+Agent [REDACTED]: That's what friends are for, I owe you one D████ and I swear to you I will take you out to Panera as soon as we get horror girl to stop KNOWING WHO WE ARE. I'm shutting down everything in here. Maybe she's tapping us.
+
+_Feed goes offline._
+
+
+  </p>
 <details>
   <summary>
     Author Notes
